@@ -1,0 +1,101 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Region,Quantity,Unit_Price,Total_Sales
+ORD-0001,2025-05-06,Ananya Rao,Smartphone,Electronics,South,1,23062.82,23062.82
+ORD-0002,2025-08-05,Aarav Sharma,Smartphone,Electronics,North,5,20182.53,100912.65
+ORD-0003,2025-11-05,Aarav Sharma,Smartphone,Electronics,South,2,20823.71,41647.42
+ORD-0004,2025-10-29,Ishaan Patel,Backpack,Accessories,North,4,1699.36,6797.44
+ORD-0005,2025-03-21,Ananya Rao,Headphones,Electronics,East,4,2420.13,9680.52
+ORD-0006,2025-07-03,Myra Shah,Smartphone,Electronics,East,1,21471.68,21471.68
+ORD-0007,2025-08-24,Rohan Das,Monitor,Electronics,North,3,14859.96,44579.88
+ORD-0008,2025-11-18,Tara Iyer,Pen Pack,Stationery,East,1,121.25,121.25
+ORD-0009,2025-01-24,Vivaan Gupta,Monitor,Electronics,South,2,14572.8,29145.6
+ORD-0010,2025-02-21,Kabir Singh,Desk,Furniture,East,1,12852.76,12852.76
+ORD-0011,2025-07-01,Ananya Rao,Water Bottle,Accessories,East,3,419.64,1258.92
+ORD-0012,2025-10-01,Aditi Joshi,Smartphone,Electronics,South,5,22593.9,112969.5
+ORD-0013,2025-11-24,Aditi Joshi,Headphones,Electronics,South,4,2439.73,9758.92
+ORD-0014,2025-01-17,Reyansh Verma,Notebook,Stationery,East,1,75.66,75.66
+ORD-0015,2025-10-18,Advik Menon,Pen Pack,Stationery,East,3,109.59,328.77
+ORD-0016,2025-11-26,Sana Khan,Office Chair,Furniture,South,4,7343.45,29373.8
+ORD-0017,2025-10-15,Rohan Das,Desk,Furniture,East,2,11391.91,22783.82
+ORD-0018,2025-07-24,Meera Nair,Monitor,Electronics,South,4,15113.9,60455.6
+ORD-0019,2025-01-25,Myra Shah,Headphones,Electronics,North,5,2496.76,12483.8
+ORD-0020,2025-08-05,Tara Iyer,Headphones,Electronics,North,2,2646.04,5292.08
+ORD-0021,2025-08-28,Rohan Das,Pen Pack,Stationery,East,4,122.3,489.2
+ORD-0022,2025-02-28,Vivaan Gupta,Backpack,Accessories,East,1,1864.9,1864.9
+ORD-0023,2025-03-22,Sana Khan,Notebook,Stationery,North,1,76.7,76.7
+ORD-0024,2025-09-17,Advik Menon,Desk,Furniture,North,5,12628.71,63143.55
+ORD-0025,2025-03-20,Meera Nair,Desk,Furniture,South,5,12261.53,61307.65
+ORD-0026,2025-11-03,Meera Nair,Backpack,Accessories,West,5,1950.66,9753.3
+ORD-0027,2025-06-07,Ananya Rao,Laptop,Electronics,North,1,59720.08,59720.08
+ORD-0028,2025-02-13,Aditi Joshi,Office Chair,Furniture,West,5,8170.42,40852.1
+ORD-0029,2025-03-07,Vivaan Gupta,Smartphone,Electronics,West,5,23169.67,115848.35
+ORD-0030,2025-11-07,Kabir Singh,Backpack,Accessories,South,2,1715.42,3430.84
+ORD-0031,2025-07-24,Vivaan Gupta,Backpack,Accessories,East,2,1876.66,3753.32
+ORD-0032,2025-05-07,Ananya Rao,Water Bottle,Accessories,North,5,445.63,2228.15
+ORD-0033,2025-04-28,Tara Iyer,Notebook,Stationery,South,1,81.41,81.41
+ORD-0034,2025-01-31,Ananya Rao,Laptop,Electronics,North,1,57286.25,57286.25
+ORD-0035,2025-05-02,Ishaan Patel,Laptop,Electronics,West,3,50279.43,150838.29
+ORD-0036,2025-10-20,Tara Iyer,Office Chair,Furniture,West,5,6948.47,34742.35
+ORD-0037,2025-04-08,Diya Reddy,Office Chair,Furniture,North,4,7961.25,31845.0
+ORD-0038,2025-08-28,Myra Shah,Pen Pack,Stationery,North,3,118.17,354.51
+ORD-0039,2025-06-23,Reyansh Verma,Smartphone,Electronics,North,1,21571.53,21571.53
+ORD-0040,2025-08-18,Arjun Kumar,Office Chair,Furniture,West,2,7035.31,14070.62
+ORD-0041,2025-02-08,Sana Khan,Headphones,Electronics,North,3,2481.31,7443.93
+ORD-0042,2025-02-17,Advik Menon,Laptop,Electronics,South,5,58696.3,293481.5
+ORD-0043,2025-04-20,Myra Shah,Headphones,Electronics,West,4,2492.82,9971.28
+ORD-0044,2025-07-19,Ishaan Patel,Laptop,Electronics,West,2,53668.7,107337.4
+ORD-0045,2025-10-12,Vivaan Gupta,Desk,Furniture,West,4,12471.82,49887.28
+ORD-0046,2025-01-30,Tara Iyer,Headphones,Electronics,North,2,2398.35,4796.7
+ORD-0047,2025-09-02,Rohan Das,Notebook,Stationery,South,1,72.8,72.8
+ORD-0048,2025-04-06,Diya Reddy,Laptop,Electronics,North,5,50381.23,251906.15
+ORD-0049,2025-10-19,Ananya Rao,Office Chair,Furniture,North,4,6929.83,27719.32
+ORD-0050,2025-10-26,Tara Iyer,Monitor,Electronics,East,1,13773.83,13773.83
+ORD-0051,2025-06-10,Ananya Rao,Desk,Furniture,East,2,12407.34,24814.68
+ORD-0052,2025-06-03,Sana Khan,Pen Pack,Stationery,East,2,124.12,248.24
+ORD-0053,2025-10-16,Diya Reddy,Smartphone,Electronics,North,1,21816.46,21816.46
+ORD-0054,2025-03-09,Advik Menon,Backpack,Accessories,East,2,1802.12,3604.24
+ORD-0055,2025-03-22,Sana Khan,Smartphone,Electronics,East,2,21425.92,42851.84
+ORD-0056,2025-10-11,Ishaan Patel,Monitor,Electronics,North,5,12621.9,63109.5
+ORD-0057,2025-02-24,Aditi Joshi,Headphones,Electronics,South,3,2307.71,6923.13
+ORD-0058,2025-06-25,Ananya Rao,Desk,Furniture,East,3,12251.59,36754.77
+ORD-0059,2025-01-27,Diya Reddy,Backpack,Accessories,West,4,1710.4,6841.6
+ORD-0060,2025-03-08,Vivaan Gupta,Desk,Furniture,East,1,10808.51,10808.51
+ORD-0061,2025-08-07,Rohan Das,Headphones,Electronics,North,4,2525.84,10103.36
+ORD-0062,2025-12-20,Advik Menon,Smartphone,Electronics,South,1,23958.22,23958.22
+ORD-0063,2025-10-26,Rohan Das,Backpack,Accessories,South,1,1920.45,1920.45
+ORD-0064,2025-07-06,Advik Menon,Pen Pack,Stationery,North,2,109.0,218.0
+ORD-0065,2025-12-08,Diya Reddy,Notebook,Stationery,East,2,82.91,165.82
+ORD-0066,2025-03-21,Advik Menon,Backpack,Accessories,South,4,1970.58,7882.32
+ORD-0067,2025-01-13,Arjun Kumar,Headphones,Electronics,East,2,2690.71,5381.42
+ORD-0068,2025-12-26,Diya Reddy,Pen Pack,Stationery,West,2,114.4,228.8
+ORD-0069,2025-08-24,Meera Nair,Laptop,Electronics,East,4,51946.77,207787.08
+ORD-0070,2025-04-09,Kabir Singh,Office Chair,Furniture,East,2,6785.5,13571.0
+ORD-0071,2025-05-23,Meera Nair,Desk,Furniture,West,1,13120.53,13120.53
+ORD-0072,2025-03-01,Advik Menon,Backpack,Accessories,East,3,1958.13,5874.39
+ORD-0073,2025-05-16,Aarav Sharma,Headphones,Electronics,North,5,2731.27,13656.35
+ORD-0074,2025-06-10,Kabir Singh,Monitor,Electronics,North,4,13567.92,54271.68
+ORD-0075,2025-01-23,Aditi Joshi,Pen Pack,Stationery,West,5,112.56,562.8
+ORD-0076,2025-10-03,Vivaan Gupta,Laptop,Electronics,South,5,59681.33,298406.65
+ORD-0077,2025-12-07,Advik Menon,Notebook,Stationery,East,4,73.12,292.48
+ORD-0078,2025-03-05,Aditi Joshi,Monitor,Electronics,East,3,14457.48,43372.44
+ORD-0079,2025-06-17,Kabir Singh,Backpack,Accessories,East,3,1860.08,5580.24
+ORD-0080,2025-12-07,Kabir Singh,Backpack,Accessories,South,2,1689.06,3378.12
+ORD-0081,2025-10-08,Myra Shah,Monitor,Electronics,North,5,13442.66,67213.3
+ORD-0082,2025-10-24,Tara Iyer,Desk,Furniture,East,3,11304.44,33913.32
+ORD-0083,2025-04-20,Rohan Das,Water Bottle,Accessories,West,4,444.79,1779.16
+ORD-0084,2025-12-06,Vivaan Gupta,Headphones,Electronics,East,1,2391.89,2391.89
+ORD-0085,2025-04-26,Reyansh Verma,Smartphone,Electronics,South,2,22760.3,45520.6
+ORD-0086,2025-09-01,Tara Iyer,Headphones,Electronics,North,1,2273.11,2273.11
+ORD-0087,2025-10-22,Ananya Rao,Water Bottle,Accessories,West,4,484.75,1939.0
+ORD-0088,2025-12-02,Aditi Joshi,Water Bottle,Accessories,North,4,426.96,1707.84
+ORD-0089,2025-12-23,Rohan Das,Smartphone,Electronics,West,4,20762.9,83051.6
+ORD-0090,2025-03-04,Sana Khan,Laptop,Electronics,South,5,52241.18,261205.9
+ORD-0091,2025-11-01,Meera Nair,Water Bottle,Accessories,West,5,493.91,2469.55
+ORD-0092,2025-10-08,Sana Khan,Monitor,Electronics,South,5,13794.87,68974.35
+ORD-0093,2025-05-07,Myra Shah,Water Bottle,Accessories,East,4,428.33,1713.32
+ORD-0094,2025-05-21,Sana Khan,Backpack,Accessories,North,4,1845.63,7382.52
+ORD-0095,2025-06-13,Advik Menon,Desk,Furniture,North,2,11452.12,22904.24
+ORD-0096,2025-12-22,Arjun Kumar,Headphones,Electronics,South,2,2365.63,4731.26
+ORD-0097,2025-10-05,Sana Khan,Smartphone,Electronics,West,4,21593.44,86373.76
+ORD-0098,2025-07-19,Advik Menon,Laptop,Electronics,North,2,58661.8,117323.6
+ORD-0099,2025-06-30,Ishaan Patel,Monitor,Electronics,West,4,13935.54,55742.16
+ORD-0100,2025-10-07,Reyansh Verma,Pen Pack,Stationery,South,5,125.94,629.7
